@@ -1,0 +1,15 @@
+[project]
+name = "legacylift"
+version = "0.1.0"
+description = "Multi-agent COBOL modernization with verified equivalence"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["migrated", "tests/fixtures"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
